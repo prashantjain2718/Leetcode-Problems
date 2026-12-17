@@ -6,7 +6,7 @@ class Solution {
             p++;
         }
         if (p == n) return;
-        q = p;
+        q = p + 1;
         while (q < n) {
             if(nums[q]!=0){
                 nums[p] = nums[q];
@@ -15,6 +15,5 @@ class Solution {
             }
             q++;
         }
-        return;
     }
 }
