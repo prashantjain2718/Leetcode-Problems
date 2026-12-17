@@ -1,7 +1,6 @@
 class Solution {
     public int numRescueBoats(int[] people, int limit) {
         int n = people.length;
-        HashMap<Integer, Integer> map = new HashMap<>();
         int boats = 0;
         Arrays.sort(people);
         int heavy = n - 1;
